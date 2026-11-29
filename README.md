@@ -14,11 +14,11 @@ x install cloc
 
 ## Code insight
 
-Total: **23,539** lines of code across **515** files in the top 5 languages.
+Total: **23,559** lines of code across **516** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Yaml | 11,735 | 489 | 6 | 492 |
+| Yaml | 11,755 | 490 | 6 | 493 |
 | R | 698 | 312 | 95 | 3 |
 | Python | 693 | 134 | 159 | 15 |
 | CHeader | 617 | 780 | 191 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.12` (2026-11-13)
-- **Last commit**: 2026-11-18
+- **Last commit**: 2026-11-28
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 23,695 · **Forks**: 1,125 · **Open issues**: 770 · **Contributors**: 144
+- **Stars**: 23,696 · **Forks**: 1,125 · **Open issues**: 771 · **Contributors**: 144
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 195 · **Open PRs**: 0 · **Closed issues**: 744 · **Open issues**: 26 · **Commits**: 1371
+- **Releases**: 26 · **Merged PRs**: 195 · **Open PRs**: 0 · **Closed issues**: 745 · **Open issues**: 26 · **Commits**: 1373
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 1 | 0 | 1 | 0 | 8 |
-| last60d | 2026-09-29 | 1 | 6 | 0 | 4 | 1 | 18 |
-| 90d | 2026-08-30 | 1 | 6 | 0 | 7 | 2 | 24 |
-| last180d | 2026-06-01 | 2 | 12 | 0 | 13 | 2 | 42 |
-| 360d | 2025-12-03 | 3 | 22 | 0 | 25 | 3 | 76 |
-| last720d | 2024-12-08 | 5 | 38 | 0 | 75 | 7 | 205 |
+| 30d | 2026-10-30 | 1 | 1 | 0 | 2 | 0 | 10 |
+| last60d | 2026-09-30 | 1 | 6 | 0 | 5 | 1 | 20 |
+| 90d | 2026-08-31 | 1 | 6 | 0 | 8 | 2 | 26 |
+| last180d | 2026-06-02 | 2 | 12 | 0 | 14 | 2 | 44 |
+| 360d | 2025-12-04 | 3 | 22 | 0 | 26 | 3 | 78 |
+| last720d | 2024-12-09 | 5 | 38 | 0 | 76 | 7 | 207 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for cloc lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:06:48Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:48:46Z._
