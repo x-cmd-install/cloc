@@ -31,8 +31,8 @@ Overall score: **4 / 10**
 Lowest-scoring checks:
 
 - **Code-Review** (3/10) — Found 7/21 approved changesets -- score normalized to 3
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Packaging** (-1/10) — packaging workflow not detected
 
 ## Source
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 23,698 · **Forks**: 1,125 · **Open issues**: 771 · **Contributors**: 144
+- **Stars**: 23,701 · **Forks**: 1,126 · **Open issues**: 773 · **Contributors**: 144
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 195 · **Open PRs**: 0 · **Closed issues**: 745 · **Open issues**: 26 · **Commits**: 1373
+- **Releases**: 26 · **Merged PRs**: 195 · **Open PRs**: 1 · **Closed issues**: 745 · **Open issues**: 28 · **Commits**: 1373
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 1 | 0 | 2 | 0 | 10 |
-| last60d | 2026-10-01 | 1 | 6 | 0 | 5 | 1 | 20 |
-| 90d | 2026-09-01 | 1 | 6 | 0 | 8 | 2 | 26 |
-| last180d | 2026-06-03 | 2 | 12 | 0 | 14 | 2 | 44 |
-| 360d | 2025-12-05 | 3 | 22 | 0 | 26 | 3 | 78 |
-| last720d | 2024-12-10 | 5 | 38 | 0 | 76 | 7 | 207 |
+| 30d | 2026-11-01 | 1 | 1 | 1 | 2 | 2 | 10 |
+| last60d | 2026-10-02 | 1 | 6 | 1 | 5 | 3 | 20 |
+| 90d | 2026-09-02 | 1 | 6 | 1 | 8 | 4 | 26 |
+| last180d | 2026-06-04 | 2 | 12 | 1 | 14 | 4 | 44 |
+| 360d | 2025-12-06 | 3 | 22 | 1 | 26 | 5 | 78 |
+| last720d | 2024-12-11 | 5 | 38 | 1 | 76 | 9 | 206 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for cloc lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:28:26Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:45:58Z._
