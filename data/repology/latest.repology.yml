@@ -1,67 +1,5 @@
-- repo: aix_osp
-  srcname: cloc
-  visiblename: cloc
-  version: "1.70"
-  origversion: 1.70-1
-  status: legacy
-- repo: aix_osp
-  srcname: cloc
-  visiblename: cloc
-  version: "1.72"
-  origversion: 1.72-1
-  status: legacy
-- repo: aix_osp
-  srcname: cloc
-  visiblename: cloc
-  version: "1.74"
-  origversion: 1.74-1
-  status: legacy
-- repo: aix_osp
-  srcname: cloc
-  visiblename: cloc
-  version: "1.76"
-  origversion: 1.76-1
-  status: legacy
-- repo: aix_osp
-  srcname: cloc
-  visiblename: cloc
-  version: "1.80"
-  origversion: 1.80-1
-  status: legacy
-- repo: aix_osp
-  srcname: cloc
-  visiblename: cloc
-  version: "1.82"
-  origversion: 1.82-1
-  status: outdated
-- repo: deepin_23
-  subrepo: main
-  srcname: cloc
-  binnames:
-    - cloc
-  visiblename: cloc
-  version: "1.98"
-  origversion: 1.98-1
-  status: legacy
-  maintainers:
-    - tmancill@debian.org
-  categories:
-    - devel
-- repo: deepin_25
-  subrepo: main
-  srcname: cloc
-  binnames:
-    - cloc
-  visiblename: cloc
-  version: "1.98"
-  origversion: 1.98-1
-  status: legacy
-  maintainers:
-    - tmancill@debian.org
-  categories:
-    - devel
-- repo: deepin_25
-  subrepo: community
+- repo: parrot
+  subrepo: parrot-updates/main
   srcname: cloc
   binnames:
     - cloc
@@ -71,8 +9,10 @@
   status: outdated
   maintainers:
     - tmancill@debian.org
-- repo: devuan_unstable
-  subrepo: unstable/main
+  categories:
+    - devel
+- repo: debian_14
+  subrepo: forky/main
   srcname: cloc
   binnames:
     - cloc
@@ -84,42 +24,8 @@
     - tmancill@debian.org
   categories:
     - devel
-- repo: kali_rolling
-  subrepo: main
-  srcname: cloc
-  binnames:
-    - cloc
-  visiblename: cloc
-  version: "2.08"
-  origversion: 2.08-2
-  status: outdated
-  maintainers:
-    - tmancill@debian.org
-  categories:
-    - devel
-- repo: kiss_community
-  subrepo: community
-  srcname: cloc
-  visiblename: cloc
-  version: "2.00"
-  origversion: null
-  status: outdated
-  maintainers:
-    - hovercatswithlasereyes@protonmail.com
-- repo: openbsd
-  srcname: textproc/cloc
-  binname: cloc
-  visiblename: textproc/cloc
-  version: "2.00"
-  origversion: null
-  status: outdated
-  summary: count lines of code
-  maintainers:
-    - jung@openbsd.org
-  categories:
-    - textproc
-- repo: devuan_4_0
-  subrepo: chimaera/main
+- repo: debian_11
+  subrepo: bullseye/main
   srcname: cloc
   binnames:
     - cloc
@@ -206,32 +112,42 @@
   version: "1.66"
   origversion: 1.66-1
   status: legacy
-- repo: alpine_3_17
-  subrepo: community
+- repo: aix_osp
   srcname: cloc
-  binname: cloc-doc
-  visiblename: cloc-doc
-  version: "1.94"
-  origversion: 1.94-r0
-  status: outdated
-  summary: Count lines of code (documentation)
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - GPL-2.0-or-later Artistic-2.0
-- repo: alpine_3_17
-  subrepo: community
-  srcname: cloc
-  binname: cloc
   visiblename: cloc
-  version: "1.94"
-  origversion: 1.94-r0
+  version: "1.70"
+  origversion: 1.70-1
+  status: legacy
+- repo: aix_osp
+  srcname: cloc
+  visiblename: cloc
+  version: "1.72"
+  origversion: 1.72-1
+  status: legacy
+- repo: aix_osp
+  srcname: cloc
+  visiblename: cloc
+  version: "1.74"
+  origversion: 1.74-1
+  status: legacy
+- repo: aix_osp
+  srcname: cloc
+  visiblename: cloc
+  version: "1.76"
+  origversion: 1.76-1
+  status: legacy
+- repo: aix_osp
+  srcname: cloc
+  visiblename: cloc
+  version: "1.80"
+  origversion: 1.80-1
+  status: legacy
+- repo: aix_osp
+  srcname: cloc
+  visiblename: cloc
+  version: "1.82"
+  origversion: 1.82-1
   status: outdated
-  summary: Count lines of code
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - GPL-2.0-or-later Artistic-2.0
 - repo: alpine_3_18
   subrepo: community
   srcname: cloc
@@ -557,20 +473,6 @@
     - jari.aalto@cygwin
   categories:
     - Perl
-- repo: debian_11
-  subrepo: bullseye/main
-  srcname: cloc
-  binnames:
-    - cloc
-  visiblename: cloc
-  version: "1.86"
-  origversion: 1.86-1
-  status: outdated
-  maintainers:
-    - jari.aalto@cante.net
-    - tmancill@debian.org
-  categories:
-    - devel
 - repo: debian_12
   subrepo: bookworm/main
   srcname: cloc
@@ -593,19 +495,6 @@
   visiblename: cloc
   version: "2.04"
   origversion: 2.04-1
-  status: outdated
-  maintainers:
-    - tmancill@debian.org
-  categories:
-    - devel
-- repo: debian_14
-  subrepo: forky/main
-  srcname: cloc
-  binnames:
-    - cloc
-  visiblename: cloc
-  version: "2.08"
-  origversion: 2.08-2
   status: outdated
   maintainers:
     - tmancill@debian.org
@@ -637,6 +526,70 @@
     - tmancill@debian.org
   categories:
     - devel
+- repo: deepin_23
+  subrepo: main
+  srcname: cloc
+  binnames:
+    - cloc
+  visiblename: cloc
+  version: "1.98"
+  origversion: 1.98-1
+  status: legacy
+  maintainers:
+    - tmancill@debian.org
+  categories:
+    - devel
+- repo: deepin_25
+  subrepo: main
+  srcname: cloc
+  binnames:
+    - cloc
+  visiblename: cloc
+  version: "1.98"
+  origversion: 1.98-1
+  status: legacy
+  maintainers:
+    - tmancill@debian.org
+  categories:
+    - devel
+- repo: deepin_25
+  subrepo: community
+  srcname: cloc
+  binnames:
+    - cloc
+  visiblename: cloc
+  version: "2.04"
+  origversion: 2.04-1
+  status: outdated
+  maintainers:
+    - tmancill@debian.org
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: cloc
+  binnames:
+    - cloc
+  visiblename: cloc
+  version: "1.86"
+  origversion: 1.86-1
+  status: outdated
+  maintainers:
+    - jari.aalto@cante.net
+    - tmancill@debian.org
+  categories:
+    - devel
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: cloc
+  binnames:
+    - cloc
+  visiblename: cloc
+  version: "2.12"
+  origversion: 2.12-1
+  status: newest
+  maintainers:
+    - tmancill@debian.org
+  categories:
+    - devel
 - repo: epel_7
   srcname: cloc
   visiblename: cloc
@@ -648,19 +601,6 @@
     - GPLv2+
   categories:
     - Development/Tools
-- repo: openeuler_22_03_lts_sp1
-  srcname: cloc
-  binnames:
-    - cloc
-  visiblename: cloc
-  version: "1.92"
-  origversion: 1.92-2.oe2203sp1
-  status: outdated
-  summary: Program line caculation tools
-  licenses:
-    - GPLv2+
-  categories:
-    - Unspecified
 - repo: epel_8
   srcname: cloc
   visiblename: cloc
@@ -710,34 +650,6 @@
     - fallback-mnt-exherbo@repology
   categories:
     - dev-util
-- repo: fedora_39
-  subrepo: release
-  srcname: cloc
-  binnames:
-    - cloc
-  visiblename: cloc
-  version: "1.90"
-  origversion: 1.90-7.fc39
-  status: legacy
-  summary: Count lines of code
-  licenses:
-    - GPLv2+
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: updates
-  srcname: cloc
-  binnames:
-    - cloc
-  visiblename: cloc
-  version: "2.02"
-  origversion: 2.02-1.fc39
-  status: outdated
-  summary: Count lines of code
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: cloc
@@ -767,20 +679,6 @@
   categories:
     - Unspecified
 - repo: fedora_41
-  subrepo: release
-  srcname: cloc
-  binnames:
-    - cloc
-  visiblename: cloc
-  version: "2.02"
-  origversion: 2.02-1.fc41
-  status: legacy
-  summary: Count lines of code
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Unspecified
-- repo: fedora_41
   subrepo: updates
   srcname: cloc
   binnames:
@@ -794,14 +692,14 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
-- repo: fedora_42
+- repo: fedora_41
   subrepo: release
   srcname: cloc
   binnames:
     - cloc
   visiblename: cloc
   version: "2.02"
-  origversion: 2.02-2.fc42
+  origversion: 2.02-1.fc41
   status: legacy
   summary: Count lines of code
   licenses:
@@ -822,6 +720,34 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
+- repo: fedora_42
+  subrepo: release
+  srcname: cloc
+  binnames:
+    - cloc
+  visiblename: cloc
+  version: "2.02"
+  origversion: 2.02-2.fc42
+  status: legacy
+  summary: Count lines of code
+  licenses:
+    - GPL-2.0-or-later
+  categories:
+    - Unspecified
+- repo: fedora_43
+  subrepo: release
+  srcname: cloc
+  binnames:
+    - cloc
+  visiblename: cloc
+  version: "2.06"
+  origversion: 2.06-2.fc43
+  status: legacy
+  summary: Count lines of code
+  licenses:
+    - GPL-2.0-or-later
+  categories:
+    - Unspecified
 - repo: fedora_43
   subrepo: updates
   srcname: cloc
@@ -836,14 +762,14 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
-- repo: fedora_43
+- repo: fedora_44
   subrepo: release
   srcname: cloc
   binnames:
     - cloc
   visiblename: cloc
-  version: "2.06"
-  origversion: 2.06-2.fc43
+  version: "2.08"
+  origversion: 2.08-1.fc44
   status: legacy
   summary: Count lines of code
   licenses:
@@ -864,15 +790,15 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
-- repo: fedora_44
-  subrepo: release
+- repo: fedora_45
+  subrepo: updates
   srcname: cloc
   binnames:
     - cloc
   visiblename: cloc
-  version: "2.08"
-  origversion: 2.08-1.fc44
-  status: legacy
+  version: "2.12"
+  origversion: 2.12-1.fc45
+  status: newest
   summary: Count lines of code
   licenses:
     - GPL-2.0-or-later
@@ -887,20 +813,6 @@
   version: "2.10"
   origversion: 2.10-1.fc45
   status: legacy
-  summary: Count lines of code
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Unspecified
-- repo: fedora_45
-  subrepo: updates
-  srcname: cloc
-  binnames:
-    - cloc
-  visiblename: cloc
-  version: "2.12"
-  origversion: 2.12-1.fc45
-  status: newest
   summary: Count lines of code
   licenses:
     - GPL-2.0-or-later
@@ -947,6 +859,17 @@
     - GPL-2+
   categories:
     - dev-util
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: cloc
+  binname: cloc
+  visiblename: cloc
+  version: "2.10"
+  origversion: 2.10-1
+  status: outdated
+  summary: Count lines of code
+  licenses:
+    - GPL-2.0-or-later
 - repo: gentoo
   srcname: dev-util/cloc
   visiblename: dev-util/cloc
@@ -984,6 +907,28 @@
   origversion: null
   status: rolling
   summary: Statistics utility to count lines of code
+- repo: kali_rolling
+  subrepo: main
+  srcname: cloc
+  binnames:
+    - cloc
+  visiblename: cloc
+  version: "2.12"
+  origversion: 2.12-1
+  status: newest
+  maintainers:
+    - tmancill@debian.org
+  categories:
+    - devel
+- repo: kiss_community
+  subrepo: community
+  srcname: cloc
+  visiblename: cloc
+  version: "2.00"
+  origversion: null
+  status: outdated
+  maintainers:
+    - hovercatswithlasereyes@protonmail.com
 - repo: liguros_stable
   srcname: dev-util/cloc
   visiblename: dev-util/cloc
@@ -1109,25 +1054,14 @@
   summary: Count lines of code
   licenses:
     - GPL-2.0-or-later
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: cloc
-  binname: cloc
-  visiblename: cloc
-  version: "2.10"
-  origversion: 2.10-1
-  status: outdated
-  summary: Count lines of code
-  licenses:
-    - GPL-2.0-or-later
 - repo: msys2_msys2
   subrepo: x86_64
   srcname: cloc
   binname: cloc
   visiblename: cloc
-  version: "2.10"
-  origversion: 2.10-2
-  status: outdated
+  version: "2.12"
+  origversion: 2.12-1
+  status: newest
   summary: Count lines of code
   licenses:
     - spdx:GPL-2.0-or-later
@@ -1186,6 +1120,17 @@
     - robert@rycee.net
   licenses:
     - GPL-2.0-or-later
+- repo: nix_stable_26_11
+  srcname: cloc
+  visiblename: cloc
+  version: "2.12"
+  origversion: null
+  status: newest
+  summary: Program that counts lines of source code
+  maintainers:
+    - robert@rycee.net
+  licenses:
+    - GPL-2.0-or-later
 - repo: nix_unstable
   srcname: cloc
   visiblename: cloc
@@ -1197,6 +1142,18 @@
     - robert@rycee.net
   licenses:
     - GPL-2.0-or-later
+- repo: openbsd
+  srcname: textproc/cloc
+  binname: cloc
+  visiblename: textproc/cloc
+  version: "2.00"
+  origversion: null
+  status: outdated
+  summary: count lines of code
+  maintainers:
+    - jung@openbsd.org
+  categories:
+    - textproc
 - repo: openeuler_22_03_lts_sp3
   srcname: cloc
   binnames:
@@ -1275,17 +1232,6 @@
     - GPLv2+
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: cloc
-  binname: cloc
-  visiblename: cloc
-  version: "2.10"
-  origversion: 2.10-1
-  status: outdated
-  summary: Count lines of code
-  licenses:
-    - GPL-2.0-or-later
 - repo: pardus_21
   subrepo: main
   srcname: cloc
@@ -1302,19 +1248,6 @@
     - devel
 - repo: parrot
   subrepo: parrot/main
-  srcname: cloc
-  binnames:
-    - cloc
-  visiblename: cloc
-  version: "2.04"
-  origversion: 2.04-1
-  status: outdated
-  maintainers:
-    - tmancill@debian.org
-  categories:
-    - devel
-- repo: parrot
-  subrepo: parrot-updates/main
   srcname: cloc
   binnames:
     - cloc
@@ -1422,9 +1355,9 @@
   binnames:
     - cloc
   visiblename: cloc
-  version: "2.08"
-  origversion: 2.08-2
-  status: outdated
+  version: "2.12"
+  origversion: 2.12-1
+  status: newest
   maintainers:
     - tmancill@debian.org
   categories:
@@ -1656,9 +1589,9 @@
   binnames:
     - cloc
   visiblename: cloc
-  version: "2.08"
-  origversion: 2.08-2
-  status: outdated
+  version: "2.12"
+  origversion: 2.12-1
+  status: newest
   maintainers:
     - tmancill@debian.org
   categories:
