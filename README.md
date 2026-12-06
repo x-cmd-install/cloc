@@ -14,11 +14,11 @@ x install cloc
 
 ## Code insight
 
-Total: **23,559** lines of code across **516** files in the top 5 languages.
+Total: **23,595** lines of code across **517** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Yaml | 11,755 | 490 | 6 | 493 |
+| Yaml | 11,775 | 491 | 6 | 494 |
 | R | 698 | 312 | 95 | 3 |
 | Python | 693 | 134 | 159 | 15 |
 | CHeader | 617 | 780 | 191 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.12` (2026-11-13)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-12-05
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 23,708 · **Forks**: 1,129 · **Open issues**: 773 · **Contributors**: 144
+- **Stars**: 23,709 · **Forks**: 1,129 · **Open issues**: 773 · **Contributors**: 145
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 195 · **Open PRs**: 2 · **Closed issues**: 745 · **Open issues**: 28 · **Commits**: 1373
+- **Releases**: 26 · **Merged PRs**: 196 · **Open PRs**: 1 · **Closed issues**: 746 · **Open issues**: 27 · **Commits**: 1377
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 1 | 2 | 2 | 2 | 10 |
-| last60d | 2026-10-06 | 1 | 6 | 2 | 5 | 3 | 20 |
-| 90d | 2026-09-06 | 1 | 6 | 2 | 7 | 3 | 26 |
-| last180d | 2026-06-08 | 2 | 12 | 2 | 14 | 4 | 44 |
-| 360d | 2025-12-10 | 3 | 22 | 2 | 24 | 5 | 78 |
-| last720d | 2024-12-15 | 5 | 38 | 2 | 76 | 9 | 205 |
+| 30d | 2026-11-06 | 1 | 2 | 1 | 3 | 1 | 0 |
+| last60d | 2026-10-07 | 1 | 7 | 1 | 6 | 2 | 0 |
+| 90d | 2026-09-07 | 1 | 7 | 1 | 8 | 2 | 0 |
+| last180d | 2026-06-09 | 2 | 13 | 1 | 14 | 3 | 0 |
+| 360d | 2025-12-11 | 3 | 23 | 1 | 25 | 4 | 0 |
+| last720d | 2024-12-16 | 5 | 39 | 1 | 77 | 8 | 209 |
 
 ## Release assets
 
@@ -70,24 +70,6 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [cloc-2.12.exe](https://github.com/AlDanial/cloc/releases/download/v2.12/cloc-2.12.exe) | 9.5 MiB | `other` |
 | [cloc-2.12.pl](https://github.com/AlDanial/cloc/releases/download/v2.12/cloc-2.12.pl) | 806.6 KiB | `other` |
-
-## Distribution status
-
-Reported by **134** distros on [repology.org](https://repology.org/project/cloc). **28** are ✅ on the latest upstream release, **80** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.12` | ✅ latest |
-| Debian 14 | `2.12` | ✅ latest |
-| Debian 13 | `2.04` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.06` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.98` | ⚠️ outdated |
-| Arch | `2.10` | ⚠️ outdated |
-| Homebrew | `2.12` | ✅ latest |
-| Fedora rawhide | `2.12` | ✅ latest |
-| Nix unstable | `2.12` | ✅ latest |
-| Void | `2.12` | ✅ latest |
-| Alpine edge | `2.12` | ✅ latest |
 
 ## Improve this data
 
@@ -98,4 +80,4 @@ Install metadata for cloc lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:14:53Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T09:02:00Z._
