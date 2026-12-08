@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 2 | 1 | 3 | 1 | 0 |
-| last60d | 2026-10-07 | 1 | 7 | 1 | 6 | 2 | 0 |
-| 90d | 2026-09-07 | 1 | 7 | 1 | 8 | 2 | 0 |
-| last180d | 2026-06-09 | 2 | 13 | 1 | 14 | 3 | 0 |
-| 360d | 2025-12-11 | 3 | 23 | 1 | 25 | 4 | 0 |
-| last720d | 2024-12-16 | 5 | 39 | 1 | 77 | 8 | 209 |
+| 30d | 2026-11-08 | 1 | 2 | 1 | 3 | 1 | 8 |
+| last60d | 2026-10-09 | 1 | 7 | 1 | 5 | 2 | 23 |
+| 90d | 2026-09-09 | 1 | 7 | 1 | 8 | 2 | 25 |
+| last180d | 2026-06-11 | 2 | 13 | 1 | 14 | 3 | 47 |
+| 360d | 2025-12-13 | 3 | 23 | 1 | 25 | 4 | 78 |
+| last720d | 2024-12-18 | 5 | 39 | 1 | 77 | 8 | 209 |
 
 ## Release assets
 
@@ -70,6 +70,24 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [cloc-2.12.exe](https://github.com/AlDanial/cloc/releases/download/v2.12/cloc-2.12.exe) | 9.5 MiB | `other` |
 | [cloc-2.12.pl](https://github.com/AlDanial/cloc/releases/download/v2.12/cloc-2.12.pl) | 806.6 KiB | `other` |
+
+## Distribution status
+
+Reported by **136** distros on [repology.org](https://repology.org/project/cloc). **31** are ✅ on the latest upstream release, **79** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.12` | ✅ latest |
+| Debian 14 | `2.12` | ✅ latest |
+| Debian 13 | `2.04` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.06` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.98` | ⚠️ outdated |
+| Arch | `2.10` | ⚠️ outdated |
+| Homebrew | `2.12` | ✅ latest |
+| Fedora rawhide | `2.12` | ✅ latest |
+| Nix unstable | `2.12` | ✅ latest |
+| Void | `2.12` | ✅ latest |
+| Alpine edge | `2.12` | ✅ latest |
 
 ## Improve this data
 
@@ -80,4 +98,4 @@ Install metadata for cloc lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:02:00Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:37:19Z._
