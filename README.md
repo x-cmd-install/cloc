@@ -14,11 +14,11 @@ x install cloc
 
 ## Code insight
 
-Total: **23,635** lines of code across **519** files in the top 5 languages.
+Total: **23,684** lines of code across **520** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Yaml | 11,815 | 493 | 6 | 496 |
+| Yaml | 11,835 | 494 | 6 | 497 |
 | R | 698 | 312 | 95 | 3 |
 | Python | 693 | 134 | 159 | 15 |
 | CHeader | 617 | 780 | 191 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.12` (2026-11-13)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-11
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 23,716 · **Forks**: 1,129 · **Open issues**: 774 · **Contributors**: 147
+- **Stars**: 23,718 · **Forks**: 1,129 · **Open issues**: 774 · **Contributors**: 147
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 198 · **Open PRs**: 2 · **Closed issues**: 746 · **Open issues**: 28 · **Commits**: 1382
+- **Releases**: 26 · **Merged PRs**: 199 · **Open PRs**: 1 · **Closed issues**: 747 · **Open issues**: 27 · **Commits**: 1385
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 4 | 2 | 2 | 2 | 11 |
-| last60d | 2026-10-12 | 1 | 9 | 2 | 5 | 3 | 26 |
-| 90d | 2026-09-12 | 1 | 9 | 2 | 8 | 3 | 28 |
-| last180d | 2026-06-14 | 2 | 15 | 2 | 14 | 4 | 50 |
-| 360d | 2025-12-16 | 3 | 25 | 2 | 25 | 5 | 81 |
-| last720d | 2024-12-21 | 5 | 41 | 2 | 77 | 9 | 213 |
+| 30d | 2026-11-12 | 1 | 5 | 1 | 3 | 1 | 13 |
+| last60d | 2026-10-13 | 1 | 10 | 1 | 6 | 2 | 28 |
+| 90d | 2026-09-13 | 1 | 10 | 1 | 9 | 2 | 30 |
+| last180d | 2026-06-15 | 2 | 16 | 1 | 15 | 3 | 52 |
+| 360d | 2025-12-17 | 3 | 26 | 1 | 26 | 4 | 83 |
+| last720d | 2024-12-22 | 5 | 42 | 1 | 78 | 8 | 214 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for cloc lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:35:51Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:14:05Z._
