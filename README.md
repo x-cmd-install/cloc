@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 23,719 · **Forks**: 1,129 · **Open issues**: 774 · **Contributors**: 147
+- **Stars**: 23,719 · **Forks**: 1,130 · **Open issues**: 775 · **Contributors**: 147
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 199 · **Open PRs**: 1 · **Closed issues**: 747 · **Open issues**: 27 · **Commits**: 1385
+- **Releases**: 26 · **Merged PRs**: 199 · **Open PRs**: 2 · **Closed issues**: 747 · **Open issues**: 28 · **Commits**: 1385
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 5 | 1 | 3 | 1 | 10 |
-| last60d | 2026-10-16 | 1 | 10 | 1 | 6 | 2 | 28 |
-| 90d | 2026-09-16 | 1 | 10 | 1 | 8 | 2 | 28 |
-| last180d | 2026-06-18 | 2 | 16 | 1 | 14 | 3 | 50 |
-| 360d | 2025-12-20 | 3 | 26 | 1 | 26 | 4 | 83 |
-| last720d | 2024-12-25 | 5 | 42 | 1 | 78 | 8 | 214 |
+| 30d | 2026-11-16 | 0 | 5 | 2 | 3 | 2 | 10 |
+| last60d | 2026-10-17 | 1 | 10 | 2 | 6 | 3 | 28 |
+| 90d | 2026-09-17 | 1 | 10 | 2 | 8 | 3 | 28 |
+| last180d | 2026-06-19 | 2 | 16 | 2 | 14 | 4 | 50 |
+| 360d | 2025-12-21 | 3 | 26 | 2 | 26 | 5 | 83 |
+| last720d | 2024-12-26 | 5 | 42 | 2 | 77 | 9 | 214 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for cloc lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:55:12Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:05:52Z._
