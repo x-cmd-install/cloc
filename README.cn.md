@@ -47,22 +47,22 @@ x install cloc
 
 ## 流行度
 
-- **Star**: 23,728 · **Fork**: 1,131 · **开放 issue**: 776 · **贡献者**: 151
+- **Star**: 23,733 · **Fork**: 1,131 · **开放 issue**: 776 · **贡献者**: 151
 
 ## 累计统计
 
-- **发布数**: 26 · **已合并 PR**: 202 · **开放 PR**: 0 · **已关闭 issue**: 749 · **开放 issue**: 27 · **提交数**: 1403
+- **发布数**: 26 · **已合并 PR**: 202 · **开放 PR**: 1 · **已关闭 issue**: 750 · **开放 issue**: 26 · **提交数**: 1403
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 7 | 0 | 5 | 1 | 24 |
-| last60d | 2026-10-23 | 1 | 10 | 0 | 6 | 2 | 32 |
-| 90d | 2026-09-23 | 1 | 13 | 0 | 9 | 2 | 42 |
-| last180d | 2026-06-25 | 2 | 19 | 0 | 16 | 3 | 64 |
-| 360d | 2025-12-27 | 3 | 29 | 0 | 28 | 4 | 97 |
-| last720d | 2025-01-01 | 5 | 45 | 0 | 79 | 8 | 231 |
+| 30d | 2026-11-23 | 0 | 7 | 1 | 6 | 0 | 24 |
+| last60d | 2026-10-24 | 1 | 8 | 1 | 7 | 0 | 32 |
+| 90d | 2026-09-24 | 1 | 13 | 1 | 10 | 1 | 42 |
+| last180d | 2026-06-26 | 2 | 19 | 1 | 17 | 2 | 64 |
+| 360d | 2025-12-28 | 3 | 29 | 1 | 28 | 3 | 97 |
+| last720d | 2025-01-02 | 5 | 45 | 1 | 80 | 7 | 231 |
 
 ## Release 资产
 
@@ -70,24 +70,6 @@ x install cloc
 |------|-----:|----------|
 | [cloc-2.12.exe](https://github.com/AlDanial/cloc/releases/download/v2.12/cloc-2.12.exe) | 9.5 MiB | `other` |
 | [cloc-2.12.pl](https://github.com/AlDanial/cloc/releases/download/v2.12/cloc-2.12.pl) | 806.6 KiB | `other` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/cloc) 上共有 **136** 个发行版报告此项目。**32** 个 ✅ 已是最新上游版本，**78** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `2.12` | ✅ latest |
-| Debian 14 | `2.12` | ✅ latest |
-| Debian 13 | `2.04` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.06` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.98` | ⚠️ outdated |
-| Arch | `2.10` | ⚠️ outdated |
-| Homebrew | `2.12` | ✅ latest |
-| Fedora rawhide | `2.12` | ✅ latest |
-| Nix unstable | `2.12` | ✅ latest |
-| Void | `2.12` | ✅ latest |
-| Alpine edge | `2.12` | ✅ latest |
 
 ## 改进这些数据
 
@@ -98,4 +80,4 @@ cloc 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T06:54:00Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T06:38:15Z._
