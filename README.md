@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 23,740 · **Forks**: 1,135 · **Open issues**: 776 · **Contributors**: 151
+- **Stars**: 23,744 · **Forks**: 1,136 · **Open issues**: 776 · **Contributors**: 151
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 202 · **Open PRs**: 8 · **Closed issues**: 750 · **Open issues**: 26 · **Commits**: 1403
+- **Releases**: 26 · **Merged PRs**: 202 · **Open PRs**: 9 · **Closed issues**: 750 · **Open issues**: 26 · **Commits**: 1403
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 7 | 8 | 5 | 0 | 20 |
-| last60d | 2026-10-29 | 1 | 8 | 8 | 7 | 0 | 32 |
-| 90d | 2026-09-29 | 1 | 13 | 8 | 10 | 1 | 42 |
-| last180d | 2026-07-01 | 2 | 19 | 8 | 17 | 2 | 61 |
-| 360d | 2026-01-02 | 3 | 29 | 8 | 28 | 3 | 95 |
-| last720d | 2025-01-07 | 5 | 44 | 8 | 79 | 7 | 231 |
+| 30d | 2026-11-29 | 0 | 7 | 9 | 5 | 0 | 20 |
+| last60d | 2026-10-30 | 1 | 8 | 9 | 7 | 0 | 32 |
+| 90d | 2026-09-30 | 1 | 13 | 9 | 10 | 1 | 42 |
+| last180d | 2026-07-02 | 2 | 19 | 9 | 17 | 2 | 61 |
+| 360d | 2026-01-03 | 3 | 29 | 9 | 28 | 3 | 95 |
+| last720d | 2025-01-08 | 5 | 44 | 9 | 79 | 7 | 228 |
 
 ## Release assets
 
@@ -70,24 +70,6 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [cloc-2.12.exe](https://github.com/AlDanial/cloc/releases/download/v2.12/cloc-2.12.exe) | 9.5 MiB | `other` |
 | [cloc-2.12.pl](https://github.com/AlDanial/cloc/releases/download/v2.12/cloc-2.12.pl) | 806.6 KiB | `other` |
-
-## Distribution status
-
-Reported by **137** distros on [repology.org](https://repology.org/project/cloc). **34** are ✅ on the latest upstream release, **76** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.12` | ✅ latest |
-| Debian 14 | `2.12` | ✅ latest |
-| Debian 13 | `2.04` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.06` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.98` | ⚠️ outdated |
-| Arch | `2.12` | ✅ latest |
-| Homebrew | `2.12` | ✅ latest |
-| Fedora rawhide | `2.12` | ✅ latest |
-| Nix unstable | `2.12` | ✅ latest |
-| Void | `2.12` | ✅ latest |
-| Alpine edge | `2.12` | ✅ latest |
 
 ## Improve this data
 
@@ -98,4 +80,4 @@ Install metadata for cloc lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:59:18Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:26:53Z._
